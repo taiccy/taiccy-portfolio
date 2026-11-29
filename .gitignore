@@ -1,0 +1,26 @@
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# WordPress core
+/wordpress/*
+
+# Keep wp-content in Git
+!/wordpress/wp-content/
+/wordpress/wp-content/*
+
+# Themes and plugins
+!/wordpress/wp-content/themes/
+/wordpress/wp-content/themes/*
+
+!/wordpress/wp-content/plugins/
+/wordpress/wp-content/plugins/*
+
+# Uploads are managed separately
+/wordpress/wp-content/uploads/
+
+# OS
+.DS_Store
+Thumbs.db
